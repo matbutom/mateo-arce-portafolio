@@ -282,7 +282,16 @@
       ]
     },
     "biblioteca-cuir": {
-      description: ["Texto placeholder para Biblioteca Cuir."],
+      description: [
+        "Diseño del sitio web de Biblioteca Cuir, colectivo de investigación y creación que activa en Santiago y cuida una colección de objetos de memorias disidentes. Trabajo realizado junto a Aarón Montoya y Janis Sepúlveda.",
+        "Reúne el manifiesto del colectivo, el catálogo de su colección, un portafolio de prácticas, activaciones y obras, y una sección para donar. El portafolio se actualiza desde un formulario, sin tocar código. Parte de un proyecto financiado por el Fondo Regional de las Artes, línea de difusión, 2025."
+      ],
+      source: "https://bibliotecacuir.org/",
+      sourceLabel: "sitio web",
+      links: [
+        { href: "https://bibliotecacuir.org/", label: "sitio web" },
+        { href: "https://github.com/bibliotecaCuir/bibliotecacuir.github.io", label: "código fuente" }
+      ],
       mediaColumns: 1,
       mediaWidth: "100%",
       media: [
@@ -291,7 +300,15 @@
       ]
     },
     "otra-ciudad": {
-      description: ["Texto placeholder para Otra Ciudad."],
+      description: [
+        "Diseño gráfico y digital del sitio web de Otra Ciudad, oficina dedicada al diseño e implementación de estrategias y proyectos de espacio público, en el cruce entre urbanismo, arquitectura, arte y diseño.",
+        "El sitio presenta sus proyectos —en ciudades como París, Santiago, Ciudad de México, Nueva York y Boston—, el equipo y su trayectoria. Los contenidos se administran desde un CMS con acceso protegido."
+      ],
+      source: "https://otraciudad.cl/",
+      sourceLabel: "sitio web",
+      links: [
+        { href: "https://otraciudad.cl/", label: "sitio web" }
+      ],
       mediaColumns: 1,
       mediaWidth: "100%",
       media: [
@@ -301,8 +318,50 @@
         { type: "video", src: "assets/otra-ciudad/otra-ciudad-04.mp4", alt: "Otra Ciudad", w: 1440, h: 894 }
       ]
     },
+    "partitura": {
+      description: [
+        "Obra sonora interactiva: objetos cotidianos —una piedra, un fósforo, un reloj, un dominó— se ponen sobre un disco que gira; una cámara los lee al pasar y los convierte en sonido. Cada objeto puede sonar como el contorno de su silueta, como una nota de caja de música o como sí mismo: la piedra golpea, el fósforo se enciende, el lápiz escribe.",
+        "Trabajo final del curso Laboratorio B, en el segundo módulo del Magíster en Artes Mediales de la Universidad de Chile.",
+        "A partir del objeto sonoro de Pierre Schaeffer y las tres escuchas de Michel Chion. Todo corre en el navegador, sin dependencias: análisis de imagen y síntesis de sonido (modal, partículas, procedural y Karplus-Strong) escritos a mano en JavaScript."
+      ],
+      source: "https://github.com/matbutom/partitura",
+      sourceLabel: "código fuente",
+      links: [
+        { href: "https://github.com/matbutom/partitura", label: "código fuente" },
+        { href: "https://partitura.mateoarce.cl/", label: "sitio web" },
+        { href: "https://partitura.mateoarce.cl/sonidos/", label: "sonidos" }
+      ],
+      media: [
+        { type: "image", src: "assets/partitura/banner.webp", alt: "Partitura", w: 2400, h: 783 },
+        { type: "video", src: "assets/partitura/thumb.mp4", alt: "Partitura", w: 960, h: 600 },
+        { type: "video", src: "assets/partitura/partitura-taller.mp4", alt: "Partitura", w: 1440, h: 900 },
+        { type: "video", src: "assets/partitura/partitura-sinfonia.mp4", alt: "Partitura", w: 1440, h: 900 },
+        { type: "video", src: "assets/partitura/partitura-caja.mp4", alt: "Partitura", w: 1440, h: 900 },
+        { type: "video", src: "assets/partitura/partitura-cantera.mp4", alt: "Partitura", w: 1440, h: 900 },
+        { type: "image", src: "assets/partitura/partitura-01.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-02.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-03.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-04.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-05.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-06.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-07.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-08.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-09.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "image", src: "assets/partitura/partitura-10.webp", alt: "Partitura", w: 2000, h: 1250 }
+      ]
+    },
     "rafita-studio": {
-      description: ["Texto placeholder para Rafita Studio."],
+      description: [
+        "Rafita Studio es mi estudio de diseño y arte personal, que cofundé con Daniela Salamanca. Hacemos ilustraciones, productos y piezas gráficas para celebrar a los perritos con humor, ternura y mucho color.",
+        "Diseñé y programé el sitio web del estudio: nuestros proyectos y el catálogo de ilustraciones, prints y stickers, administrados desde un CMS propio para subir contenido sin tocar código."
+      ],
+      source: "https://rafita-studio.cl/",
+      sourceLabel: "sitio web",
+      links: [
+        { href: "https://rafita-studio.cl/", label: "sitio web" },
+        { href: "https://github.com/Rafita-Studio/rafita-studio", label: "código fuente" },
+        { href: "https://www.instagram.com/rafita.studio/", label: "instagram" }
+      ],
       mediaColumns: 1,
       mediaWidth: "100%",
       media: [
