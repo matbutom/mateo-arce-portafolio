@@ -332,22 +332,12 @@
         { href: "https://partitura.mateoarce.cl/sonidos/", label: "sonidos" }
       ],
       media: [
-        { type: "image", src: "assets/partitura/banner.webp", alt: "Partitura", w: 2400, h: 783 },
-        { type: "video", src: "assets/partitura/thumb.mp4", alt: "Partitura", w: 960, h: 600 },
         { type: "video", src: "assets/partitura/partitura-taller.mp4", alt: "Partitura", w: 1440, h: 900 },
-        { type: "video", src: "assets/partitura/partitura-sinfonia.mp4", alt: "Partitura", w: 1440, h: 900 },
-        { type: "video", src: "assets/partitura/partitura-caja.mp4", alt: "Partitura", w: 1440, h: 900 },
-        { type: "video", src: "assets/partitura/partitura-cantera.mp4", alt: "Partitura", w: 1440, h: 900 },
-        { type: "image", src: "assets/partitura/partitura-01.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-02.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-03.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-04.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-05.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-06.webp", alt: "Partitura", w: 2000, h: 1250 },
         { type: "image", src: "assets/partitura/partitura-07.webp", alt: "Partitura", w: 2000, h: 1250 },
+        { type: "video", src: "assets/partitura/partitura-sinfonia.mp4", alt: "Partitura", w: 1440, h: 900 },
         { type: "image", src: "assets/partitura/partitura-08.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-09.webp", alt: "Partitura", w: 2000, h: 1250 },
-        { type: "image", src: "assets/partitura/partitura-10.webp", alt: "Partitura", w: 2000, h: 1250 }
+        { type: "video", src: "assets/partitura/partitura-caja.mp4", alt: "Partitura", w: 1440, h: 900 },
+        { type: "image", src: "assets/partitura/partitura-09.webp", alt: "Partitura", w: 2000, h: 1250 }
       ]
     },
     "rafita-studio": {
