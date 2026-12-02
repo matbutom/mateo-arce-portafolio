@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>**//**//**//**</title>
+    <link rel="stylesheet" href="https://use.typekit.net/lhe1ara.css" />
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="../assets/pixel-asterisk-favicon.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="192x192"
+      href="../assets/pixel-asterisk-favicon.png"
+    />
+  </head>
+  <body>
+    <!-- ASCII Loading Overlay -->
+    <div class="ascii-overlay"><div class="ascii-grid"></div></div>
+
+    <!-- Portada -->
+    <img class="project-cover" src="../assets/555mas555/555mas555-02.webp" alt="555+555=101010 — caja de metal iluminada con la tapa suspendida" />
+
+    <main class="project-page">
+      <a class="home-link" href="../index.html">← inicio</a>
+      <h1 class="project-title">555+555=101010</h1>
+      <div class="project-subtitle">Septiembre — 2026</div>
+      <div class="project-description">
+        555+555=101010 es una obra sonora construida a partir de las
+        <a href="pcb-mam.html" class="pink-link"><strong>placas de circuito impreso</strong></a>
+        diseñadas en el Magíster en Artes Mediales.
+      </div>
+      <div class="project-description">
+        La obra explora la capacidad de un circuito de darse feedback a sí mismo y así generar una obra viva, en constante mutación con respecto a su entorno lumínico.
+      </div>
+      <div class="project-description">
+        Es una caja de metal que guarda dos placas 555 y una placa
+        <a href="parla.html" class="pink-link"><strong>Parla</strong></a>
+        —una PCB con un LM386 que amplifica el speaker—, hecha por Aarón Montoya. Una de las placas 555 genera pulsos de luz; la otra los recibe con una fotorresistencia (LDR) y los convierte en sonido. Dentro de la caja, un potenciómetro funciona como resistencia variable para cambiar la velocidad del clock.
+      </div>
+      <div class="project-description">
+        La tapa, suspendida de un resorte, vuela sobre la caja: al moverse deja entrar más o menos luz y hace variar el tono del 555.
+      </div>
+      <div class="project-description" style="margin-bottom: 34px;">
+        Hecha para el curso Aplicaciones Tecnológicas A, dictado por Claudia González. El video tiene sonido; si no lo escuchas, actívalo en sus controles.
+      </div>
+
+      <div class="project-gallery gallery-2col">
+        <video id="obraVideo" src="../assets/555mas555/555mas555-video.mp4" loop playsinline controls></video>
+        <img src="../assets/555mas555/555mas555-03.webp" alt="555+555=101010 03" />
+        <img src="../assets/555mas555/555mas555-05.webp" alt="555+555=101010 05" />
+        <img src="../assets/555mas555/555mas555-06.webp" alt="555+555=101010 06" />
+        <img src="../assets/555mas555/555mas555-09.webp" alt="555+555=101010 09" />
+        <img src="../assets/555mas555/555mas555-11.webp" alt="555+555=101010 11" />
+      </div>
+    </main>
+
+    <!-- Lightbox HTML -->
+    <div class="lightbox-overlay" id="lightboxOverlay">
+      <span class="lightbox-close" id="lightboxClose">&times;</span>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+    </div>
+
+    <!-- Lightbox JS -->
+    <script>
+      // Video con sonido: intenta reproducir con audio; si el navegador lo bloquea,
+      // parte en silencio y activa el sonido con la primera interacción.
+      (function () {
+        const video = document.getElementById('obraVideo');
+        if (!video) return;
+        video.play().catch(function () {
+          video.muted = true;
+          video.play().catch(function () {});
+          const unmute = function () {
+            video.muted = false;
+            video.play().catch(function () {});
+            ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
+              document.removeEventListener(ev, unmute);
+            });
+          };
+          ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
+            document.addEventListener(ev, unmute);
+          });
+        });
+      })();
+
+      document.querySelectorAll('.project-gallery img').forEach(img => {
+        img.style.cursor = "zoom-in";
+        img.addEventListener('click', function () {
+          const overlay = document.getElementById('lightboxOverlay');
+          const lightboxImg = document.getElementById('lightboxImg');
+          lightboxImg.src = this.src;
+          lightboxImg.alt = this.alt || "";
+          overlay.classList.add('active');
+        });
+      });
+
+      document.getElementById('lightboxOverlay').addEventListener('click', function (e) {
+        if (e.target === this || e.target.id === 'lightboxClose') {
+          this.classList.remove('active');
+          document.getElementById('lightboxImg').src = "";
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === "Escape") {
+          document.getElementById('lightboxOverlay').classList.remove('active');
+          document.getElementById('lightboxImg').src = "";
+        }
+      });
+    </script>
+    <script src="../scripts/transition.js"></script>
+  </body>
+</html>

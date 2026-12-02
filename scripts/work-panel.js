@@ -44,6 +44,26 @@
         { type: "image", src: "assets/pcb-mam/IMG_6137.webp", alt: "PCB MAM", w: 2048, h: 1365 }
       ]
     },
+    "555mas555": {
+      description: [
+        "555+555=101010 es una obra sonora construida a partir de las placas de circuito impreso diseñadas en el Magíster en Artes Mediales.",
+        "La obra explora la capacidad de un circuito de darse feedback a sí mismo y así generar una obra viva, en constante mutación con respecto a su entorno lumínico.",
+        "Es una caja de metal que guarda dos placas 555 y una placa Parla —una PCB con un LM386 que amplifica el speaker—, hecha por Aarón Montoya. Una de las placas 555 genera pulsos de luz; la otra los recibe con una fotorresistencia (LDR) y los convierte en sonido. Dentro de la caja, un potenciómetro funciona como resistencia variable para cambiar la velocidad del clock.",
+        "La tapa, suspendida de un resorte, vuela sobre la caja: al moverse deja entrar más o menos luz y hace variar el tono del 555.",
+        "Hecha para el curso Aplicaciones Tecnológicas A, dictado por Claudia González."
+      ],
+      source: "projects/555mas555.html",
+      sourceLabel: "página del proyecto",
+      media: [
+        { type: "video", src: "assets/555mas555/555mas555-video.mp4", alt: "555+555=101010", w: 720, h: 1280, sound: true },
+        { type: "image", src: "assets/555mas555/555mas555-02.webp", alt: "555+555=101010", w: 2048, h: 1368 },
+        { type: "image", src: "assets/555mas555/555mas555-03.webp", alt: "555+555=101010", w: 1368, h: 2048 },
+        { type: "image", src: "assets/555mas555/555mas555-05.webp", alt: "555+555=101010", w: 1536, h: 2048 },
+        { type: "image", src: "assets/555mas555/555mas555-06.webp", alt: "555+555=101010", w: 1536, h: 2048 },
+        { type: "image", src: "assets/555mas555/555mas555-09.webp", alt: "555+555=101010", w: 1536, h: 2048 },
+        { type: "image", src: "assets/555mas555/555mas555-11.webp", alt: "555+555=101010", w: 1536, h: 2048 }
+      ]
+    },
     parla: {
       description: [
         "Parla es un parlante de escritorio con amplificador mono construido alrededor del circuito integrado LM386. Un proyecto de electrónica que explora el diseño de objetos sonoros análogos, desde el esquema del circuito hasta el enclosure físico."
@@ -398,10 +418,22 @@
         element.style.aspectRatio = item.w + " / " + item.h;
       }
       if (item.type === "video") {
-        element.autoplay = true;
         element.loop = true;
-        element.muted = true;
         element.playsInline = true;
+        if (item.sound) {
+          // Video con sonido: se abre con un clic, así que el navegador suele
+          // permitir el audio; si lo bloquea, parte en silencio.
+          element.controls = true;
+          setTimeout(function () {
+            element.play().catch(function () {
+              element.muted = true;
+              element.play().catch(function () {});
+            });
+          }, 0);
+        } else {
+          element.autoplay = true;
+          element.muted = true;
+        }
       }
       return element;
     }
