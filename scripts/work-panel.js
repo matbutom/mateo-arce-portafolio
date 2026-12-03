@@ -158,7 +158,10 @@
       media: [
         { type: "video", src: "assets/interactive-letters/interactive_letters01.mp4", alt: "Interactive Letters", w: 924, h: 1280 },
         { type: "video", src: "assets/interactive-letters/interactive_letters02.mp4", alt: "Interactive Letters", w: 2842, h: 1474 },
-        { type: "video", src: "assets/interactive-letters/interactive_letters03.mp4", alt: "Interactive Letters", w: 2842, h: 1474 }
+        { type: "video", src: "assets/interactive-letters/interactive_letters03.mp4", alt: "Interactive Letters", w: 2842, h: 1474 },
+        { type: "video", src: "assets/interactive-letters/interactive_letters04.mp4", alt: "Interactive Letters", w: 720, h: 1280 },
+        { type: "image", src: "assets/interactive-letters/il_montaje01.webp", alt: "Interactive Letters", w: 1536, h: 2048 },
+        { type: "image", src: "assets/interactive-letters/il_montaje02.webp", alt: "Interactive Letters", w: 960, h: 1280 }
       ]
     },
     "lateral-image-editor": {
