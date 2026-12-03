@@ -2,112 +2,14 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>**//**//**//**</title>
-    <link rel="stylesheet" href="https://use.typekit.net/lhe1ara.css" />
-    <link rel="stylesheet" href="../styles/style.css" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="../assets/pixel-asterisk-favicon.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="192x192"
-      href="../assets/pixel-asterisk-favicon.png"
-    />
+    <meta name="robots" content="noindex" />
+    <!-- Los proyectos solo se ven en el panel de selected work. -->
+    <meta http-equiv="refresh" content="0; url=../index.html#selected-work/lateral-image-editor" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/pixel-asterisk-favicon.png" />
+    <script>location.replace("../index.html#selected-work/lateral-image-editor");</script>
   </head>
   <body>
-    <!-- ASCII Loading Overlay -->
-    <div class="ascii-overlay"><div class="ascii-grid"></div></div>
-
-    <!-- Portada -->
-    <img class="project-cover" src="../assets/Lateral Image Editor/Logo/LIE_logo.webp" alt="Lateral Image Editor — portada" />
-
-    <main class="project-page">
-      <a class="home-link" href="../index.html">← inicio</a>
-      <h1 class="project-title">Lateral Image Editor</h1>
-      <div class="project-subtitle">Agosto – Diciembre 2024</div>
-      <div class="project-description">
-        Proyecto realizado para criti.ca y su medio digital Lateral.<br>
-        Se programó una herramienta en mechanic.design para editar imágenes de forma fácil, diseñando una interfaz con filtros activables para ver los efectos en tiempo real.
-      </div>
-      <div class="project-description" style="margin-bottom: 34px;">
-        Para más detalles puedes revisar este
-        <a
-          href="https://github.com/criticaLateral/practica-mateo-2024"
-          class="pink-link" 
-          target="_blank"
-          rel="noopener"
-        >
-          <strong>enlace</strong>
-        </a>.
-      </div>
-      <div class="project-gallery gallery-2col">
-        <img
-          src="../assets/Lateral Image Editor/Imagenes con efectos/captura01.webp"
-          alt="Efecto Blend Colors"
-        />
-        <img
-          src="../assets/Lateral Image Editor/Imagenes con efectos/captura02.webp"
-          alt="Efecto Blend Colors"
-        />
-        <img
-          src="../assets/Lateral Image Editor/Imagenes con efectos/captura03.webp"
-          alt="Efecto Blend Colors"
-        />
-        <img
-          src="../assets/Lateral Image Editor/Imagenes con efectos/blendColors-2024-09-23-18-08 (1).webp"
-          alt="Efecto Blend Colors"
-        />
-        <img
-          src="../assets/Lateral Image Editor/Imagenes con efectos/halftonePruebas-2024-09-23-18-08 (1).webp"
-          alt="Halftone Pruebas"
-        />
-        <img
-          src="../assets/Lateral Image Editor/Imagenes con efectos/imagen-bitmap (1).webp"
-          alt="Bitmap"
-        />
-      </div>
-    </main>
-
-    <!-- Lightbox HTML -->
-    <div class="lightbox-overlay" id="lightboxOverlay">
-      <span class="lightbox-close" id="lightboxClose">&times;</span>
-      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
-    </div>
-
-    <!-- Lightbox JS -->
-    <script>
-      // Lightbox para imágenes en .project-gallery
-      document.querySelectorAll('.project-gallery img').forEach(img => {
-        img.style.cursor = "zoom-in";
-        img.addEventListener('click', function () {
-          const overlay = document.getElementById('lightboxOverlay');
-          const lightboxImg = document.getElementById('lightboxImg');
-          lightboxImg.src = this.src;
-          lightboxImg.alt = this.alt || "";
-          overlay.classList.add('active');
-        });
-      });
-
-      // Cerrar lightbox al hacer click en overlay o botón cerrar
-      document.getElementById('lightboxOverlay').addEventListener('click', function (e) {
-        if (e.target === this || e.target.id === 'lightboxClose') {
-          this.classList.remove('active');
-          document.getElementById('lightboxImg').src = "";
-        }
-      });
-
-      // Cerrar lightbox con Escape
-      document.addEventListener('keydown', function (e) {
-        if (e.key === "Escape") {
-          document.getElementById('lightboxOverlay').classList.remove('active');
-          document.getElementById('lightboxImg').src = "";
-        }
-      });
-    </script>
-    <script src="../scripts/transition.js"></script>
+    <a href="../index.html#selected-work/lateral-image-editor">selected work</a>
   </body>
 </html>

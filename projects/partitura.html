@@ -2,100 +2,14 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>**//**//**//**</title>
-    <link rel="stylesheet" href="https://use.typekit.net/lhe1ara.css" />
-    <link rel="stylesheet" href="../styles/style.css" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="../assets/pixel-asterisk-favicon.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="192x192"
-      href="../assets/pixel-asterisk-favicon.png"
-    />
+    <meta name="robots" content="noindex" />
+    <!-- Los proyectos solo se ven en el panel de selected work. -->
+    <meta http-equiv="refresh" content="0; url=../index.html#selected-work/partitura" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/pixel-asterisk-favicon.png" />
+    <script>location.replace("../index.html#selected-work/partitura");</script>
   </head>
   <body>
-    <!-- ASCII Loading Overlay -->
-    <div class="ascii-overlay"><div class="ascii-grid"></div></div>
-
-    <!-- Portada -->
-    <img class="project-cover" src="../assets/partitura/banner.webp" alt="Partitura — tres discos girando con objetos cotidianos" />
-
-    <main class="project-page">
-      <a class="home-link" href="../index.html">← inicio</a>
-      <h1 class="project-title">Partitura</h1>
-      <div class="project-subtitle">Noviembre — 2026</div>
-      <div class="project-description">
-        Partitura es una obra sonora interactiva: objetos cotidianos —una piedra, un fósforo, un reloj, un dominó— se ponen sobre un disco que gira; una cámara los lee al pasar y los convierte en sonido. Cada objeto puede sonar como el contorno de su silueta, como una nota de caja de música o como sí mismo: la piedra golpea, el fósforo se enciende, el lápiz escribe.
-      </div>
-      <div class="project-description">
-        Trabajo final del curso Laboratorio B, en el segundo módulo del Magíster en Artes Mediales de la Universidad de Chile.
-      </div>
-      <div class="project-description">
-        La obra parte del <em>objeto sonoro</em> de Pierre Schaeffer —que lo descubrió con un disco que giraba— y de las tres escuchas de Michel Chion, que recorren sus tres modos: <strong>dron</strong> (la forma del objeto vuelta timbre), <strong>caja de música</strong> (cada objeto toca una nota al cruzar la línea de lectura) y <strong>figurativo</strong> (el objeto suena a sí mismo). En el modo figurativo, la perilla de afinación lleva cada objeto de su sonido tal cual a instrumento: la piedra se vuelve litófono; el dominó, marimba.
-      </div>
-      <div class="project-description">
-        Todo corre en el navegador, sin dependencias. La cámara separa los objetos del fondo, los reconoce por su huella y traduce tamaño, luz y color en altura, volumen y armonía. Los sonidos se sintetizan muestra por muestra —síntesis modal, partículas, procedural y cuerda pulsada (Karplus-Strong)—, diseñados primero en un laboratorio en Python y llevados después a tiempo real. Se pueden tocar hasta cuatro discos a la vez, guardar presets y sumar objetos nuevos a partir de una foto.
-      </div>
-      <div class="project-description" style="margin-bottom: 34px;">
-        Puedes tocar la obra
-        <a href="https://partitura.mateoarce.cl/" class="pink-link" target="_blank" rel="noopener"><strong>aquí</strong></a>,
-        escuchar los sonidos figurativos con sus fichas y espectrogramas
-        <a href="https://partitura.mateoarce.cl/sonidos/" class="pink-link" target="_blank" rel="noopener"><strong>aquí</strong></a>
-        y ver el código fuente
-        <a href="https://github.com/matbutom/partitura" class="pink-link" target="_blank" rel="noopener"><strong>aquí</strong></a>.
-      </div>
-      <div class="project-description" style="margin-bottom: 34px;">
-        Los videos tienen sonido: actívalo en sus controles.
-      </div>
-
-      <div class="project-gallery gallery-2col">
-        <video src="../assets/partitura/partitura-taller.mp4" autoplay loop muted playsinline controls></video>
-        <img src="../assets/partitura/partitura-07.webp" alt="Modo dron con el osciloscopio X-Y" />
-        <video src="../assets/partitura/partitura-sinfonia.mp4" autoplay loop muted playsinline controls></video>
-        <img src="../assets/partitura/partitura-08.webp" alt="Laboratorio de sonidos: ficha de Schaeffer de la piedra" />
-        <video src="../assets/partitura/partitura-caja.mp4" autoplay loop muted playsinline controls></video>
-        <img src="../assets/partitura/partitura-09.webp" alt="Laboratorio de sonidos: fósforo quemado y su espectrograma" />
-      </div>
-    </main>
-
-    <!-- Lightbox HTML -->
-    <div class="lightbox-overlay" id="lightboxOverlay">
-      <span class="lightbox-close" id="lightboxClose">&times;</span>
-      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
-    </div>
-
-    <!-- Lightbox JS -->
-    <script>
-      document.querySelectorAll('.project-gallery img').forEach(img => {
-        img.style.cursor = "zoom-in";
-        img.addEventListener('click', function () {
-          const overlay = document.getElementById('lightboxOverlay');
-          const lightboxImg = document.getElementById('lightboxImg');
-          lightboxImg.src = this.src;
-          lightboxImg.alt = this.alt || "";
-          overlay.classList.add('active');
-        });
-      });
-
-      document.getElementById('lightboxOverlay').addEventListener('click', function (e) {
-        if (e.target === this || e.target.id === 'lightboxClose') {
-          this.classList.remove('active');
-          document.getElementById('lightboxImg').src = "";
-        }
-      });
-
-      document.addEventListener('keydown', function (e) {
-        if (e.key === "Escape") {
-          document.getElementById('lightboxOverlay').classList.remove('active');
-          document.getElementById('lightboxImg').src = "";
-        }
-      });
-    </script>
-    <script src="../scripts/transition.js"></script>
+    <a href="../index.html#selected-work/partitura">selected work</a>
   </body>
 </html>

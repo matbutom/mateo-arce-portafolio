@@ -2,125 +2,14 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>**//**//**//**</title>
-    <link rel="stylesheet" href="https://use.typekit.net/lhe1ara.css" />
-    <link rel="stylesheet" href="../styles/style.css" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="../assets/pixel-asterisk-favicon.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="192x192"
-      href="../assets/pixel-asterisk-favicon.png"
-    />
+    <meta name="robots" content="noindex" />
+    <!-- Los proyectos solo se ven en el panel de selected work. -->
+    <meta http-equiv="refresh" content="0; url=../index.html#selected-work/radio-regalon" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/pixel-asterisk-favicon.png" />
+    <script>location.replace("../index.html#selected-work/radio-regalon");</script>
   </head>
   <body>
-    <!-- ASCII Loading Overlay -->
-    <div class="ascii-overlay"><div class="ascii-grid"></div></div>
-
-    <!-- Portada -->
-    <img class="project-cover" src="../assets/radio-regalon/logo_animado.gif" alt="Radio Regalón — portada" />
-
-    <main class="project-page">
-      <a class="home-link" href="../index.html">← inicio</a>
-      <h1 class="project-title">Radio Regalón</h1>
-      <div class="project-subtitle">Enero 2025 – Actualidad</div>
-      <div class="project-description">
-        Radio Regalón es un proyecto de Aarón Montoya-Moraga desde Santiago de
-        Chile para el mundo.<br />
-        <strong>Brand design by Mateo Arce :)</strong>
-      </div>
-      <div class="project-description">
-        Este proyecto y diseño de marcas fue hecho completamente con código.<br />
-        La diagramación y diseño fueron programados en <strong>p5.js</strong>.
-        Además, se desarrollaron visuales pensadas para conciertos y pantallas
-        interactivas con sonido.
-      </div>
-      <div class="project-description" style="margin-bottom: 34px">
-        Para ver las gráficas interactivas haz click
-        <a
-          href="https://github.com/matbutom/radioregalon.github.io"
-          class="pink-link" 
-          target="_blank"
-          rel="noopener"
-        >
-          <strong>aquí</strong> </a
-        >.
-      </div>
-      <div class="project-gallery gallery-2col">
-        <img
-          src="../assets/radio-regalon/LOGO DEMOS/radio_regalon_demo_Mesa de trabajo 1.webp"
-          alt="Logo demo 1 Radio Regalón"
-        />
-        <img
-          src="../assets/radio-regalon/LOGO DEMOS/radio_regalon_demo-02.webp"
-          alt="Logo demo 3 Radio Regalón"
-        />
-        <img
-          src="../assets/radio-regalon/LOGO DEMOS/Captura de pantalla 2025-06-01 a la(s) 18.22.58.webp"
-          alt="Logo demo 4 Radio Regalón"
-        />
-        <video
-          src="../assets/radio-regalon/LOGO DEMOS/grabacion01.mp4"
-          controls
-          loop
-          muted
-          playsinline
-        >
-          Tu navegador no soporta video HTML5.
-        </video>
-        <video
-          src="../assets/radio-regalon/LOGO DEMOS/grabacion02.mp4"
-          controls
-          loop
-          muted
-          playsinline
-        >
-          Tu navegador no soporta video HTML5.
-        </video>
-      </div>
-    </main>
-
-    <!-- Lightbox HTML -->
-    <div class="lightbox-overlay" id="lightboxOverlay">
-      <span class="lightbox-close" id="lightboxClose">&times;</span>
-      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
-    </div>
-
-    <!-- Lightbox JS -->
-    <script>
-      // Lightbox para imágenes en .project-gallery
-      document.querySelectorAll('.project-gallery img').forEach(img => {
-        img.style.cursor = "zoom-in";
-        img.addEventListener('click', function () {
-          const overlay = document.getElementById('lightboxOverlay');
-          const lightboxImg = document.getElementById('lightboxImg');
-          lightboxImg.src = this.src;
-          lightboxImg.alt = this.alt || "";
-          overlay.classList.add('active');
-        });
-      });
-
-      // Cerrar lightbox al hacer click en overlay o botón cerrar
-      document.getElementById('lightboxOverlay').addEventListener('click', function (e) {
-        if (e.target === this || e.target.id === 'lightboxClose') {
-          this.classList.remove('active');
-          document.getElementById('lightboxImg').src = "";
-        }
-      });
-
-      // Cerrar lightbox con Escape
-      document.addEventListener('keydown', function (e) {
-        if (e.key === "Escape") {
-          document.getElementById('lightboxOverlay').classList.remove('active');
-          document.getElementById('lightboxImg').src = "";
-        }
-      });
-    </script>
-    <script src="../scripts/transition.js"></script>
+    <a href="../index.html#selected-work/radio-regalon">selected work</a>
   </body>
 </html>

@@ -29,8 +29,6 @@
         "Cuenta también con una placa para un secuenciador usando un chip integrado 4093 que se alimenta del pulso del 555 además de una placa que lleva el 4017 para generar sonidos.",
         "Las pcbs fueron diseñadas para el curso Aplicaciones Tecnológicas A, dictado por Claudia González y distribuidas y fabricadas por piruetas.xyz"
       ],
-      source: "projects/pcb-mam.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/pcb-mam/IMG_6040.webp", alt: "PCB MAM", w: 2048, h: 1365 },
         { type: "image", src: "assets/pcb-mam/IMG_6040-2.webp", alt: "PCB MAM", w: 2382, h: 1588 },
@@ -52,8 +50,6 @@
         "La tapa, suspendida de un resorte, vuela sobre la caja: al moverse deja entrar más o menos luz y hace variar el tono del 555.",
         "Hecha para el curso Aplicaciones Tecnológicas A, dictado por Claudia González."
       ],
-      source: "projects/555mas555.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "video", src: "assets/555mas555/555mas555-video.mp4", alt: "555+555=101010", w: 720, h: 1280, sound: true },
         { type: "image", src: "assets/555mas555/555mas555-02.webp", alt: "555+555=101010", w: 2048, h: 1368 },
@@ -68,8 +64,6 @@
       description: [
         "Parla es un parlante de escritorio con amplificador mono construido alrededor del circuito integrado LM386. Un proyecto de electrónica que explora el diseño de objetos sonoros análogos, desde el esquema del circuito hasta el enclosure físico."
       ],
-      source: "projects/parla.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/parla/DSC_6417.webp", alt: "Parla", w: 1704, h: 2274 },
         { type: "image", src: "assets/parla/DSC_6395.webp", alt: "Parla", w: 2592, h: 3872 },
@@ -81,8 +75,6 @@
       description: [
         "GoSkateDay es una celebración internacional del skateboarding. En esta edición en Santiago, Chile, fuimos responsables de la identidad visual y las ilustraciones del evento, desarrollando afiches, stickers y gráficos para camisetas. El trabajo combinó estética urbana y elementos propios de la cultura skate."
       ],
-      source: "projects/GoSkateDay.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/GoSkateDay/thumb/gsd thumb design.webp", alt: "Go Skate Day", w: 1080, h: 1080 },
         { type: "image", src: "assets/GoSkateDay/thumb/GSD_IG-02.webp", alt: "Go Skate Day", w: 1080, h: 1350 },
@@ -115,8 +107,6 @@
       description: [
         "Fuimos preseleccionados por súbela para el rebranding de Súbela Radio. Se desarrollaron variedad de logos, entre ellos el logo principal de la radio, y distintos programas que vendrían durante el año (El Chile que Viene y Elecciones Súbela 2024)."
       ],
-      source: "projects/Subela-News.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/SubelaNews/Subela_OK.001.webp", alt: "Subela News", w: 1024, h: 768 },
         { type: "image", src: "assets/SubelaNews/Subela_OK.002.webp", alt: "Subela News", w: 1024, h: 768 },
@@ -132,8 +122,6 @@
       description: [
         "Para el encargo, se escogió un hito histórico Chileno, que pudiera dar pie a diseñar una marca, infografías y baldosas de cerámica, con el objetivo de recordar este acontecimiento."
       ],
-      source: "projects/Colonia-Dignidad copy.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/Colonia-Dignidad/Colonia Dignidad Marca.001.webp", alt: "Colonia Dignidad", w: 586, h: 768 },
         { type: "image", src: "assets/Colonia-Dignidad/Colonia Dignidad Lamina.webp", alt: "Colonia Dignidad", w: 8268, h: 28346 },
@@ -214,8 +202,6 @@
       description: [
         "Proyectos realizados para el ramo de Programación Creativa Multimedia, aprendiendo a usar p5.js y programar."
       ],
-      source: "projects/rafita-coding-projects.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/rafita-coding-projects/Rafita_coding_pro_thumb.webp", alt: "Rafita Coding Projects", w: 4500, h: 3910 },
         { type: "video", src: "assets/rafita-coding-projects/Rafita Type Creator.mp4", alt: "Rafita Coding Projects", w: 722, h: 1260 },
@@ -281,8 +267,6 @@
       description: [
         "Libro para colorear ilustrado, impreso y diseñado para los amantes de los perritos. 🐶❤️"
       ],
-      source: "projects/Coloring-Book.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "image", src: "assets/Coloring-Book/ColouringBook_v1.webp", alt: "Coloring Book", w: 1748, h: 2480 },
         { type: "image", src: "assets/Coloring-Book/ColouringBook_v12.webp", alt: "Coloring Book", w: 3496, h: 2480 },
@@ -297,8 +281,6 @@
       description: [
         "Hicimos 4 animaciones distintas para una canción de un artista emergente, en este caso, bennytheghost. Los estilos de animación fueron: animación digital, rotoscopía, animación audiovisual y stop motion"
       ],
-      source: "projects/animaciones-benny.html",
-      sourceLabel: "página del proyecto",
       media: [
         { type: "video", src: "assets/animaciones-benny/arce_salamanca_animacion_digital.mp4", alt: "Animaciones Benny", w: 1920, h: 1080 },
         { type: "video", src: "assets/animaciones-benny/arce_salamanca_rotoscopia.mp4", alt: "Animaciones Benny", w: 1920, h: 1080 }
